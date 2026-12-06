@@ -2,7 +2,7 @@ riverbit_inc = include_directories('.')
 
 riverbit_src = files(
   'main.c',
-  'main_scene.c',
+  'scenes/menu.c',
 )
 
 riverbit_c_args = []

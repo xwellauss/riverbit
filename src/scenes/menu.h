@@ -2,4 +2,4 @@
 
 #include <starlight/core/scene/scene.h>
 
-extern Scene main_scene;
+extern Scene scene_menu;

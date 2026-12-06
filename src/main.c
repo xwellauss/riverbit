@@ -4,12 +4,12 @@
 #include <unistd.h>
 #include <string.h>
 
-#include "main_scene.h"
+#include "scenes.h"
 
 #define WINDOW_TITLE "RiverBit"
 #define WINDOW_WIDTH 1280
 #define WINDOW_HEIGHT 720
-#define UI_FONT_FILE "assets/fonts/ubuntu-nerd-font.ttf"
+#define UI_FONT_FILE "assets/fonts/monocraft.ttf"
 
 int main()
 {
@@ -26,8 +26,8 @@ int main()
 
 	engine_init(config);
 
-	scene_manager_register_scene(&main_scene);
-	scene_manager_switch_scene("MainScene");
+	register_scenes();
+	scene_manager_switch_scene("SceneMenu");
 
 	engine_run();
 
