@@ -1,0 +1,26 @@
+# starlight-example-project
+
+## Building
+Only Desktop and Web is supported. On Windows, MSYS2 should work.
+
+Clone the repo and pull in all the submodules.
+```
+git submodule update --init --recursive
+```
+
+### Desktop
+```
+CC=clang CXX=clang++ meson setup bin/desktop-debug
+meson compile -C bin/desktop-debug
+```
+
+### Web (Emscripten)
+Source emsdk first, then:
+```
+meson setup bin/web-debug --cross-file cross/emscripten.ini
+meson compile -C bin/web-debug
+```
+
+### TODO
+1. Add Android Example
+2. Add more instructions and docs
