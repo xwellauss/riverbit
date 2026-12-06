@@ -6,7 +6,7 @@
 
 #include "main_scene.h"
 
-#define WINDOW_TITLE "Starlight Example Project"
+#define WINDOW_TITLE "RiverBit"
 #define WINDOW_WIDTH 1280
 #define WINDOW_HEIGHT 720
 #define UI_FONT_FILE "assets/fonts/ubuntu-nerd-font.ttf"

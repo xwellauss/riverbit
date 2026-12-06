@@ -1,13 +1,13 @@
-starlight_example_inc = include_directories('.')
+riverbit_inc = include_directories('.')
 
-starlight_example_src = files(
+riverbit_src = files(
   'main.c',
   'main_scene.c',
 )
 
-starlight_example_c_args = []
-starlight_example_link_args = []
-starlight_example_deps = [starlight_dep]
+riverbit_c_args = []
+riverbit_link_args = []
+riverbit_deps = [starlight_dep]
 
 if host_machine.system() == 'emscripten'
   web_c_args = ['-pthread', '-DAPPDIR="appdir/"']
@@ -18,11 +18,11 @@ if host_machine.system() == 'emscripten'
     '--shell-file=' + appdir + '/index.html',
   ]
 
-  starlight_example_exe = executable('starlight_example', starlight_example_src, include_directories: starlight_example_inc, c_args: starlight_example_c_args + web_c_args, link_args: starlight_example_link_args + web_link_args, dependencies: starlight_example_deps, name_suffix: 'html')
+  riverbit_exe = executable('riverbit', riverbit_src, include_directories: riverbit_inc, c_args: riverbit_c_args + web_c_args, link_args: riverbit_link_args + web_link_args, dependencies: riverbit_deps, name_suffix: 'html')
 
 else
   desktop_c_args = ['-DAPPDIR="appdir/"']
   desktop_link_args = []
 
-  starlight_example_exe = executable('starlight_example', starlight_example_src, include_directories: starlight_example_inc, c_args: starlight_example_c_args + desktop_c_args, link_args: starlight_example_link_args + desktop_link_args, dependencies: starlight_example_deps)
+  riverbit_exe = executable('riverbit', riverbit_src, include_directories: riverbit_inc, c_args: riverbit_c_args + desktop_c_args, link_args: riverbit_link_args + desktop_link_args, dependencies: riverbit_deps)
 endif

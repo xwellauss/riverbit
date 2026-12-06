@@ -1,4 +1,6 @@
-# starlight-example-project
+# riverbit
+
+A pixelated card game(Poker)
 
 ## Building
 Only Desktop and Web is supported. On Windows, MSYS2 should work.
